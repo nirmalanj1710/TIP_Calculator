@@ -15,7 +15,7 @@ CSS: For styling to make the calculator visually appealing.
 JavaScript: For implementing the tip calculation logic.
 
 🚀 How to Use
-Clone the repository:  📁💻
+Clone the repository:  https://github.com/nirmalanj1710/TIP_Calculator.git 📁💻
 
 Open index.html in your web browser to start using the Tip Calculator. 🌐
 
