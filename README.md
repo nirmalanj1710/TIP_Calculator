@@ -1,4 +1,5 @@
 💰 Tip Calculator Project 💰
+
 🎉 Welcome to the Tip Calculator project! 🎉 This practical tool helps you quickly calculate the tip amount and total bill after adding a tip percentage. Built with HTML 📝, CSS 🎨, and JavaScript 💻, this calculator simplifies the process of determining tips. 💰
 
 Project Demo: 
